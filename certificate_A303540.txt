@@ -1,0 +1,233 @@
+n = 210107364447, n mod 4 = 3
+230 pairs (c <= d) checked; every n - C(2c,c) - C(2d,d) has a prime p = 3 mod 4 to an odd power:
+  c= 0 d= 0  n-offset=210107364445  divisible exactly by 11^1
+  c= 0 d= 1  n-offset=210107364444  divisible exactly by 4219^1
+  c= 1 d= 1  n-offset=210107364443  divisible exactly by 6367^1
+  c= 0 d= 2  n-offset=210107364440  divisible exactly by 5252684111^1
+  c= 1 d= 2  n-offset=210107364439  divisible exactly by 7^1
+  c= 2 d= 2  n-offset=210107364435  divisible exactly by 872231^1
+  c= 0 d= 3  n-offset=210107364426  divisible exactly by 3^3
+  c= 1 d= 3  n-offset=210107364425  divisible exactly by 7^1
+  c= 2 d= 3  n-offset=210107364421  divisible exactly by 1019^1
+  c= 3 d= 3  n-offset=210107364407  divisible exactly by 83^1
+  c= 0 d= 4  n-offset=210107364376  divisible exactly by 7^1
+  c= 1 d= 4  n-offset=210107364375  divisible exactly by 3^1
+  c= 2 d= 4  n-offset=210107364371  divisible exactly by 59^1
+  c= 3 d= 4  n-offset=210107364357  divisible exactly by 3^1
+  c= 4 d= 4  n-offset=210107364307  divisible exactly by 210107364307^1
+  c= 0 d= 5  n-offset=210107364194  divisible exactly by 7^1
+  c= 1 d= 5  n-offset=210107364193  divisible exactly by 23^1
+  c= 2 d= 5  n-offset=210107364189  divisible exactly by 3^1
+  c= 3 d= 5  n-offset=210107364175  divisible exactly by 19^1
+  c= 4 d= 5  n-offset=210107364125  divisible exactly by 24379^1
+  c= 5 d= 5  n-offset=210107363943  divisible exactly by 3^1
+  c= 0 d= 6  n-offset=210107363522  divisible exactly by 1831^1
+  c= 1 d= 6  n-offset=210107363521  divisible exactly by 11^1
+  c= 2 d= 6  n-offset=210107363517  divisible exactly by 2011^1
+  c= 3 d= 6  n-offset=210107363503  divisible exactly by 23^1
+  c= 4 d= 6  n-offset=210107363453  divisible exactly by 19^1
+  c= 5 d= 6  n-offset=210107363271  divisible exactly by 3^1
+  c= 6 d= 6  n-offset=210107362599  divisible exactly by 47^1
+  c= 0 d= 7  n-offset=210107361014  divisible exactly by 43^1
+  c= 1 d= 7  n-offset=210107361013  divisible exactly by 11^1
+  c= 2 d= 7  n-offset=210107361009  divisible exactly by 3^1
+  c= 3 d= 7  n-offset=210107360995  divisible exactly by 7^1
+  c= 4 d= 7  n-offset=210107360945  divisible exactly by 19^1
+  c= 5 d= 7  n-offset=210107360763  divisible exactly by 23345262307^1
+  c= 6 d= 7  n-offset=210107360091  divisible exactly by 3^1
+  c= 7 d= 7  n-offset=210107357583  divisible exactly by 3^1
+  c= 0 d= 8  n-offset=210107351576  divisible exactly by 26263418947^1
+  c= 1 d= 8  n-offset=210107351575  divisible exactly by 11^1
+  c= 2 d= 8  n-offset=210107351571  divisible exactly by 3^1
+  c= 3 d= 8  n-offset=210107351557  divisible exactly by 23027^1
+  c= 4 d= 8  n-offset=210107351507  divisible exactly by 47^1
+  c= 5 d= 8  n-offset=210107351325  divisible exactly by 3^1
+  c= 6 d= 8  n-offset=210107350653  divisible exactly by 3^1
+  c= 7 d= 8  n-offset=210107348145  divisible exactly by 3^3
+  c= 8 d= 8  n-offset=210107338707  divisible exactly by 3^1
+  c= 0 d= 9  n-offset=210107315826  divisible exactly by 3^3
+  c= 1 d= 9  n-offset=210107315825  divisible exactly by 11^1
+  c= 2 d= 9  n-offset=210107315821  divisible exactly by 43^1
+  c= 3 d= 9  n-offset=210107315807  divisible exactly by 2671^1
+  c= 4 d= 9  n-offset=210107315757  divisible exactly by 3^1
+  c= 5 d= 9  n-offset=210107315575  divisible exactly by 37243^1
+  c= 6 d= 9  n-offset=210107314903  divisible exactly by 310350539^1
+  c= 7 d= 9  n-offset=210107312395  divisible exactly by 4519^1
+  c= 8 d= 9  n-offset=210107302957  divisible exactly by 19^1
+  c= 9 d= 9  n-offset=210107267207  divisible exactly by 210107267207^1
+  c= 0 d=10  n-offset=210107179690  divisible exactly by 191^1
+  c= 1 d=10  n-offset=210107179689  divisible exactly by 3^1
+  c= 2 d=10  n-offset=210107179685  divisible exactly by 19^1
+  c= 3 d=10  n-offset=210107179671  divisible exactly by 3^1
+  c= 4 d=10  n-offset=210107179621  divisible exactly by 71^1
+  c= 5 d=10  n-offset=210107179439  divisible exactly by 1533629047^1
+  c= 6 d=10  n-offset=210107178767  divisible exactly by 23^1
+  c= 7 d=10  n-offset=210107176259  divisible exactly by 42249583^1
+  c= 8 d=10  n-offset=210107166821  divisible exactly by 67^1
+  c= 9 d=10  n-offset=210107131071  divisible exactly by 3^1
+  c=10 d=10  n-offset=210106994935  divisible exactly by 42021398987^1
+  c= 0 d=11  n-offset=210106659014  divisible exactly by 7^1
+  c= 1 d=11  n-offset=210106659013  divisible exactly by 23^1
+  c= 2 d=11  n-offset=210106659009  divisible exactly by 3^1
+  c= 3 d=11  n-offset=210106658995  divisible exactly by 2471843047^1
+  c= 4 d=11  n-offset=210106658945  divisible exactly by 107^1
+  c= 5 d=11  n-offset=210106658763  divisible exactly by 29207^1
+  c= 6 d=11  n-offset=210106658091  divisible exactly by 3^1
+  c= 7 d=11  n-offset=210106655583  divisible exactly by 3^1
+  c= 8 d=11  n-offset=210106646145  divisible exactly by 3^3
+  c= 9 d=11  n-offset=210106610395  divisible exactly by 11^1
+  c=10 d=11  n-offset=210106474259  divisible exactly by 11^1
+  c=11 d=11  n-offset=210105953583  divisible exactly by 3^1
+  c= 0 d=12  n-offset=210104660290  divisible exactly by 7^3
+  c= 1 d=12  n-offset=210104660289  divisible exactly by 3^1
+  c= 2 d=12  n-offset=210104660285  divisible exactly by 19^1
+  c= 3 d=12  n-offset=210104660271  divisible exactly by 3^1
+  c= 4 d=12  n-offset=210104660221  divisible exactly by 23^1
+  c= 5 d=12  n-offset=210104660039  divisible exactly by 210104660039^1
+  c= 6 d=12  n-offset=210104659367  divisible exactly by 31^1
+  c= 7 d=12  n-offset=210104656859  divisible exactly by 827^1
+  c= 8 d=12  n-offset=210104647421  divisible exactly by 59^1
+  c= 9 d=12  n-offset=210104611671  divisible exactly by 3^1
+  c=10 d=12  n-offset=210104475535  divisible exactly by 1448996383^1
+  c=11 d=12  n-offset=210103954859  divisible exactly by 210103954859^1
+  c=12 d=12  n-offset=210101956135  divisible exactly by 551963^1
+  c= 0 d=13  n-offset=210096963846  divisible exactly by 7^1
+  c= 1 d=13  n-offset=210096963845  divisible exactly by 179^1
+  c= 2 d=13  n-offset=210096963841  divisible exactly by 19^1
+  c= 3 d=13  n-offset=210096963827  divisible exactly by 131^1
+  c= 4 d=13  n-offset=210096963777  divisible exactly by 3^1
+  c= 5 d=13  n-offset=210096963595  divisible exactly by 42019392719^1
+  c= 6 d=13  n-offset=210096962923  divisible exactly by 210096962923^1
+  c= 7 d=13  n-offset=210096960415  divisible exactly by 42019392083^1
+  c= 8 d=13  n-offset=210096950977  divisible exactly by 2447^1
+  c= 9 d=13  n-offset=210096915227  divisible exactly by 6563^1
+  c=10 d=13  n-offset=210096779091  divisible exactly by 3^1
+  c=11 d=13  n-offset=210096258415  divisible exactly by 453199^1
+  c=12 d=13  n-offset=210094259691  divisible exactly by 3^1
+  c=13 d=13  n-offset=210086563247  divisible exactly by 11^1
+  c= 0 d=14  n-offset=210067247846  divisible exactly by 23^1
+  c= 1 d=14  n-offset=210067247845  divisible exactly by 7^1
+  c= 2 d=14  n-offset=210067247841  divisible exactly by 3^1
+  c= 3 d=14  n-offset=210067247827  divisible exactly by 439^1
+  c= 4 d=14  n-offset=210067247777  divisible exactly by 23^1
+  c= 5 d=14  n-offset=210067247595  divisible exactly by 3^1
+  c= 6 d=14  n-offset=210067246923  divisible exactly by 3^1
+  c= 7 d=14  n-offset=210067244415  divisible exactly by 7^1
+  c= 8 d=14  n-offset=210067234977  divisible exactly by 3^1
+  c= 9 d=14  n-offset=210067199227  divisible exactly by 414991^1
+  c=10 d=14  n-offset=210067063091  divisible exactly by 43^1
+  c=11 d=14  n-offset=210066542415  divisible exactly by 4668145387^1
+  c=12 d=14  n-offset=210064543691  divisible exactly by 99415307^1
+  c=13 d=14  n-offset=210056847247  divisible exactly by 16158219019^1
+  c=14 d=14  n-offset=210027131247  divisible exactly by 3^1
+  c= 0 d=15  n-offset=209952246926  divisible exactly by 23^1
+  c= 1 d=15  n-offset=209952246925  divisible exactly by 24223^1
+  c= 2 d=15  n-offset=209952246921  divisible exactly by 3^1
+  c= 3 d=15  n-offset=209952246907  divisible exactly by 55882951^1
+  c= 4 d=15  n-offset=209952246857  divisible exactly by 23^1
+  c= 5 d=15  n-offset=209952246675  divisible exactly by 3^1
+  c= 6 d=15  n-offset=209952246003  divisible exactly by 3^1
+  c= 7 d=15  n-offset=209952243495  divisible exactly by 4665605411^1
+  c= 8 d=15  n-offset=209952234057  divisible exactly by 3^1
+  c= 9 d=15  n-offset=209952198307  divisible exactly by 7830239^1
+  c=10 d=15  n-offset=209952062171  divisible exactly by 113548979^1
+  c=11 d=15  n-offset=209951541495  divisible exactly by 4665589811^1
+  c=12 d=15  n-offset=209949542771  divisible exactly by 79^1
+  c=13 d=15  n-offset=209941846327  divisible exactly by 277334011^1
+  c=14 d=15  n-offset=209912130327  divisible exactly by 3^1
+  c=15 d=15  n-offset=209797129407  divisible exactly by 3^1
+  c= 0 d=16  n-offset=209506284056  divisible exactly by 23^1
+  c= 1 d=16  n-offset=209506284055  divisible exactly by 5231^1
+  c= 2 d=16  n-offset=209506284051  divisible exactly by 3^1
+  c= 3 d=16  n-offset=209506284037  divisible exactly by 31^1
+  c= 4 d=16  n-offset=209506283987  divisible exactly by 7^1
+  c= 5 d=16  n-offset=209506283805  divisible exactly by 3^1
+  c= 6 d=16  n-offset=209506283133  divisible exactly by 3^1
+  c= 7 d=16  n-offset=209506280625  divisible exactly by 3^3
+  c= 8 d=16  n-offset=209506271187  divisible exactly by 3^1
+  c= 9 d=16  n-offset=209506235437  divisible exactly by 59^1
+  c=10 d=16  n-offset=209506099301  divisible exactly by 71^1
+  c=11 d=16  n-offset=209505578625  divisible exactly by 3^7
+  c=12 d=16  n-offset=209503579901  divisible exactly by 7^1
+  c=13 d=16  n-offset=209495883457  divisible exactly by 3907^1
+  c=14 d=16  n-offset=209466167457  divisible exactly by 3^1
+  c=15 d=16  n-offset=209351166537  divisible exactly by 3^1
+  c=16 d=16  n-offset=208905203667  divisible exactly by 3^1
+  c= 0 d=17  n-offset=207773758226  divisible exactly by 23^1
+  c= 1 d=17  n-offset=207773758225  divisible exactly by 11^1
+  c= 2 d=17  n-offset=207773758221  divisible exactly by 3^1
+  c= 3 d=17  n-offset=207773758207  divisible exactly by 31^1
+  c= 4 d=17  n-offset=207773758157  divisible exactly by 7^1
+  c= 5 d=17  n-offset=207773757975  divisible exactly by 3^1
+  c= 6 d=17  n-offset=207773757303  divisible exactly by 3^1
+  c= 7 d=17  n-offset=207773754795  divisible exactly by 292283^1
+  c= 8 d=17  n-offset=207773745357  divisible exactly by 3^1
+  c= 9 d=17  n-offset=207773709607  divisible exactly by 199^1
+  c=10 d=17  n-offset=207773573471  divisible exactly by 823^1
+  c=11 d=17  n-offset=207773052795  divisible exactly by 7^1
+  c=12 d=17  n-offset=207771054071  divisible exactly by 7^1
+  c=13 d=17  n-offset=207763357627  divisible exactly by 199^1
+  c=14 d=17  n-offset=207733641627  divisible exactly by 3^1
+  c=15 d=17  n-offset=207618640707  divisible exactly by 3^1
+  c=16 d=17  n-offset=207172677837  divisible exactly by 3^1
+  c=17 d=17  n-offset=205440152007  divisible exactly by 3^1
+  c= 0 d=18  n-offset=201032229146  divisible exactly by 23^1
+  c= 1 d=18  n-offset=201032229145  divisible exactly by 11^1
+  c= 2 d=18  n-offset=201032229141  divisible exactly by 179^1
+  c= 3 d=18  n-offset=201032229127  divisible exactly by 31^1
+  c= 4 d=18  n-offset=201032229077  divisible exactly by 23^1
+  c= 5 d=18  n-offset=201032228895  divisible exactly by 3^1
+  c= 6 d=18  n-offset=201032228223  divisible exactly by 22336914247^1
+  c= 7 d=18  n-offset=201032225715  divisible exactly by 3^1
+  c= 8 d=18  n-offset=201032216277  divisible exactly by 3^1
+  c= 9 d=18  n-offset=201032180527  divisible exactly by 43^1
+  c=10 d=18  n-offset=201032044391  divisible exactly by 2072495303^1
+  c=11 d=18  n-offset=201031523715  divisible exactly by 3^1
+  c=12 d=18  n-offset=201029524991  divisible exactly by 201029524991^1
+  c=13 d=18  n-offset=201021828547  divisible exactly by 3539^1
+  c=14 d=18  n-offset=200992112547  divisible exactly by 3^1
+  c=15 d=18  n-offset=200877111627  divisible exactly by 3^1
+  c=16 d=18  n-offset=200431148757  divisible exactly by 3^1
+  c=17 d=18  n-offset=198698622927  divisible exactly by 3^1
+  c=18 d=18  n-offset=191957093847  divisible exactly by 7247^1
+  c= 0 d=19  n-offset=174762100646  divisible exactly by 7^1
+  c= 1 d=19  n-offset=174762100645  divisible exactly by 11^1
+  c= 2 d=19  n-offset=174762100641  divisible exactly by 3^1
+  c= 3 d=19  n-offset=174762100627  divisible exactly by 31^1
+  c= 4 d=19  n-offset=174762100577  divisible exactly by 23^1
+  c= 5 d=19  n-offset=174762100395  divisible exactly by 431511359^1
+  c= 6 d=19  n-offset=174762099723  divisible exactly by 3^1
+  c= 7 d=19  n-offset=174762097215  divisible exactly by 3^1
+  c= 8 d=19  n-offset=174762087777  divisible exactly by 7699^1
+  c= 9 d=19  n-offset=174762052027  divisible exactly by 179^1
+  c=10 d=19  n-offset=174761915891  divisible exactly by 174761915891^1
+  c=11 d=19  n-offset=174761395215  divisible exactly by 3^1
+  c=12 d=19  n-offset=174759396491  divisible exactly by 443^1
+  c=13 d=19  n-offset=174751700047  divisible exactly by 174751700047^1
+  c=14 d=19  n-offset=174721984047  divisible exactly by 214531^1
+  c=15 d=19  n-offset=174606983127  divisible exactly by 22223111^1
+  c=16 d=19  n-offset=174161020257  divisible exactly by 7^1
+  c=17 d=19  n-offset=172428494427  divisible exactly by 7^1
+  c=18 d=19  n-offset=165686965347  divisible exactly by 3^1
+  c=19 d=19  n-offset=139416836847  divisible exactly by 3^1
+  c= 0 d=20  n-offset=72260835626  divisible exactly by 7^1
+  c= 1 d=20  n-offset=72260835625  divisible exactly by 11^1
+  c= 2 d=20  n-offset=72260835621  divisible exactly by 3^1
+  c= 3 d=20  n-offset=72260835607  divisible exactly by 31^1
+  c= 4 d=20  n-offset=72260835557  divisible exactly by 1511^1
+  c= 5 d=20  n-offset=72260835375  divisible exactly by 3^1
+  c= 6 d=20  n-offset=72260834703  divisible exactly by 3^1
+  c= 7 d=20  n-offset=72260832195  divisible exactly by 1605796271^1
+  c= 8 d=20  n-offset=72260822757  divisible exactly by 3^1
+  c= 9 d=20  n-offset=72260787007  divisible exactly by 72260787007^1
+  c=10 d=20  n-offset=72260650871  divisible exactly by 1363408507^1
+  c=11 d=20  n-offset=72260130195  divisible exactly by 11^1
+  c=12 d=20  n-offset=72258131471  divisible exactly by 103^1
+  c=13 d=20  n-offset=72250435027  divisible exactly by 83^1
+  c=14 d=20  n-offset=72220719027  divisible exactly by 3^1
+  c=15 d=20  n-offset=72105718107  divisible exactly by 3^1
+  c=16 d=20  n-offset=71659755237  divisible exactly by 3^1
+  c=17 d=20  n-offset=69927229407  divisible exactly by 3^1
+  c=18 d=20  n-offset=63185700327  divisible exactly by 3^1
+  c=19 d=20  n-offset=36915571827  divisible exactly by 3^3
+CERTIFICATE VERIFIED: n is a counterexample to OEIS A303540.
